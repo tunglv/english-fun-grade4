@@ -1,0 +1,8 @@
+
+{
+  "name": "English Fun for Grade 4",
+  "description": "An interactive English learning application designed specifically for 4th graders, featuring AI-powered quizzes, vocabulary practice, and a friendly AI tutor to help master English concepts based on the primary school curriculum.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
